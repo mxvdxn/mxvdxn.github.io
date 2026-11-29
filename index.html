@@ -551,11 +551,23 @@ button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visib
 @media (hover: none) { .strip-visual > .motion-toggle { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 
+
+/* MXVDXN header social links: compact on desktop, two rows on narrower screens. */
+.site-header { gap: clamp(20px, 2.6vw, 42px); }
+.header-socials { display: flex; align-items: center; gap: clamp(14px, 1.5vw, 24px); padding-left: clamp(18px, 2vw, 32px); border-left: 1px solid #ffffff66; font-family: var(--mono); font-size: 12px; font-weight: 500; white-space: nowrap; }
+.header-socials a { min-height: 44px; color: #fff; text-shadow: 0 1px 9px #000a; }
+.header-socials a:hover, .header-socials a:focus-visible { color: #d0d0d0; }
+@media (max-width: 900px) {
+  .site-header { display: grid; grid-template-columns: 1fr; grid-template-rows: 44px 48px; align-items: center; justify-content: stretch; height: 92px; gap: 0; padding: 0 20px; }
+  .header-socials { grid-row: 1; justify-self: end; gap: 19px; border: 0; padding-left: 0; font-size: 11px; }
+  .site-nav { grid-row: 2; justify-content: space-between; width: 100%; gap: 10px; font-size: 11px; }
+  .site-nav a, .header-socials a { min-height: 40px; }
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#work">Skip to works</a>
-<header class="site-header"><nav class="site-nav" aria-label="Main navigation"><a href="#work">Works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#partnerships">Partners</a></nav></header>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation"><a href="#work">Works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#partnerships">Partners</a></nav><nav class="header-socials" aria-label="Social media"><a href="https://x.com/mxvdxn" target="_blank" rel="noopener noreferrer" aria-label="MXVDXN on X">X</a><a href="https://www.instagram.com/mxvdxn" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/@mxvdxn-studio" target="_blank" rel="noopener noreferrer">YouTube</a></nav></header>
 <main>
   <section class="visual-hero" id="top" aria-labelledby="visual-title">
     <video poster="https://i.ytimg.com/vi/z2qI9wah94M/maxresdefault.jpg" data-loop autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="https://github.com/mxvdxn/mxvdxn.github.io/raw/refs/heads/main/video_files/MXVDXN_VIDEO_LOOP.mp4" type="video/mp4"></video>
@@ -745,7 +757,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visib
     <div class="portfolio-contact-copy"><p>For commissions, collaborations or licensing, get in touch.</p><p>Based in Jakarta.</p></div>
   </section>
 </main>
-<footer class="site-footer"><span>Dan Pradana // Creator &amp; Showrunner // &copy; 2026</span><span>All Rights Reserved</span></footer>
+<footer class="site-footer"><span>&copy; 2026 MXVDXN</span><span>ALL RIGHTS RESERVED</span></footer>
 <div class="player-modal" id="player-modal" aria-hidden="true">
   <div class="player-dialog" role="dialog" aria-modal="true" aria-label="Video player">
     <button class="player-close" id="player-close" type="button">Close</button>
