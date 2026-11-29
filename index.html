@@ -563,6 +563,80 @@ button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visib
   .site-nav { grid-row: 2; justify-content: space-between; width: 100%; gap: 10px; font-size: 11px; }
   .site-nav a, .header-socials a { min-height: 40px; }
 }
+
+/* Interactive hover polish: visible feedback without changing the layout. */
+@media (hover: hover) and (pointer: fine) {
+  .site-nav a, .header-socials a {
+    position: relative;
+    transition: color .22s ease, opacity .22s ease;
+  }
+  .site-nav a::after, .header-socials a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 5px;
+    height: 2px;
+    background: #fff;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform .26s ease;
+    pointer-events: none;
+  }
+  .site-nav a:hover::after, .site-nav a:focus-visible::after,
+  .header-socials a:hover::after, .header-socials a:focus-visible::after {
+    transform: scaleX(1);
+  }
+  .strip-visual .strip-loop, .strip-visual .strip-poster {
+    transition: transform .55s cubic-bezier(.2,.8,.2,1), filter .55s ease;
+  }
+  .strip-project:hover > .strip-visual .strip-loop,
+  .strip-project:hover > .strip-visual .strip-poster {
+    transform: scale(1.035);
+    filter: brightness(1.1);
+  }
+  .strip-summary {
+    transition: background .32s ease, border-color .32s ease;
+  }
+  .strip-project:hover .strip-summary {
+    background: linear-gradient(0deg, #000c, #0000 80%);
+    border-bottom-color: #ffffff7a;
+  }
+  .strip-caption h3 {
+    transition: transform .28s ease;
+  }
+  .strip-project:hover .strip-caption h3 {
+    transform: translateY(-4px);
+  }
+  .primary, .secondary {
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease, border-color .22s ease;
+  }
+  .primary:hover, .secondary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px #0008;
+  }
+  .episode-card .thumbnail img {
+    transition: transform .4s ease, filter .4s ease;
+  }
+  .episode-card:hover .thumbnail img {
+    transform: scale(1.045);
+    filter: brightness(1.1);
+  }
+  .episode-card:hover .card-shell {
+    border-color: #9a9a9a;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav a::after, .header-socials a::after,
+  .strip-project:hover .strip-visual .strip-loop,
+  .strip-project:hover .strip-visual .strip-poster,
+  .strip-project:hover .strip-caption h3,
+  .primary:hover, .secondary:hover,
+  .episode-card:hover .thumbnail img {
+    transform: none !important;
+    transition: none !important;
+  }
+}
 </style>
 </head>
 <body>
