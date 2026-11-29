@@ -146,8 +146,8 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .about-panel p + p { margin-top: 17px; }
 .about-panel .about-lead { color: #e0e5ec; font-size: 16px; line-height: 1.75; }
 .partnership-section { padding-top: 32px; padding-bottom: 34px; background: #0b0e13; }
-.partnership-inner { max-width: 1160px; }
-.partner-art { width: 100%; aspect-ratio: 5 / 1; background-image: var(--partner-art); background-size: contain; background-position: center; background-repeat: no-repeat; }
+.partnership-inner { width: 100%; max-width: 1680px; }
+.partner-art { width: 100%; height: clamp(240px, 20vw, 370px); background-image: var(--partner-art); background-size: 100% auto; background-position: center; background-repeat: no-repeat; }
 .partner-mobile { display: none; }
 .contact { padding-top: 58px; padding-bottom: 62px; background: #0b0e13; }
 .contact > div { display: grid; grid-template-columns: 1fr .85fr; gap: 14px 70px; align-items: end; }
@@ -258,7 +258,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   .partnership-section { padding-top: 35px; padding-bottom: 30px; }
   .partnership-inner > .sr-only { position: static; width: auto; height: auto; clip-path: none; overflow: visible; white-space: normal; margin-bottom: 22px; color: #d1d7df; font-family: var(--display); font-size: 22px; font-weight: 500; letter-spacing: -.02em; }
   .partner-art { display: none; }
-  .partner-mobile { display: block; width: 100%; aspect-ratio: 5 / 1; background-image: var(--partner-art); background-size: contain; background-position: center; background-repeat: no-repeat; }
+  .partner-mobile { display: block; width: 100%; aspect-ratio: 3 / 1; background-image: var(--partner-art); background-size: 100% auto; background-position: center; background-repeat: no-repeat; }
   .partner-logo { aspect-ratio: 3 / 1; background-image: var(--partner-art); background-size: 500% auto; background-position: var(--logo-x) 63%; background-repeat: no-repeat; }
   .partner-logo:last-child { grid-column: 1 / -1; width: calc(50% - 4px); justify-self: center; }
   .contact { padding-top: 40px; padding-bottom: 43px; }
