@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101111">
+  <meta name="description" content="School is their cover. Meet Sari, Ploy, and the world of AFTER SCHOOL AGENTS, an independent short-film series by MXVDXN.">
+  <meta property="og:title" content="AFTER SCHOOL AGENTS — School is their cover.">
+  <meta property="og:description" content="Classes, friendships, and covert assignments. Step inside AFTER SCHOOL AGENTS.">
+  <title>AFTER SCHOOL AGENTS — School is their cover.</title>
+  <style>
+    :root{--ink:#101111;--panel:#181a19;--paper:#eeede6;--muted:#a6a9a3;--line:rgba(238,237,230,.2);--accent:#ff603d;--green:#bdcfab;--mono:'Courier New',monospace;--sans:Arial,Helvetica,sans-serif;--display:Impact,'Arial Narrow',sans-serif;--gutter:clamp(22px,4vw,72px)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}::selection{background:var(--accent);color:var(--ink)}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}button,a{-webkit-tap-highlight-color:transparent}button{border-radius:0}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:6px}button:disabled{cursor:default}img{max-width:100%;display:block}h1,h2,h3,p,figure{margin:0}p{line-height:1.7}svg{display:block}section[id]{scroll-margin-top:70px}.mono{font:10px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.12em}.kicker{display:flex;align-items:center;gap:12px;font:11px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase}.kicker::before{content:'+';color:var(--accent);font-size:21px;line-height:12px}.arrow{display:inline-block;font-family:var(--sans);transition:transform .25s}.link:hover .arrow{transform:translate(3px,-3px)}.skip{position:fixed;top:-100px;left:20px;padding:14px;background:var(--paper);color:var(--ink);z-index:100}.skip:focus{top:15px}.site-header{position:absolute;z-index:10;top:0;left:0;width:100%;height:90px;padding:0 var(--gutter);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:24px}.brand{font-size:13px;font-weight:900;line-height:.95;letter-spacing:-.02em;width:100px}.brand span{display:block}.brand span:last-child{font-size:24px;letter-spacing:-.06em}.header-right{display:flex;align-items:center;gap:40px}.site-nav{display:flex;gap:30px}.site-nav a{font:10px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;padding:10px 0;position:relative}.site-nav a::after{content:'';position:absolute;left:0;right:100%;bottom:2px;height:1px;background:currentColor;transition:right .2s}.site-nav a:hover::after{right:0}.watch-nav{border:1px solid rgba(238,237,230,.6);padding:12px 16px;font:10px var(--mono);letter-spacing:.05em;display:flex;gap:30px;align-items:center}.watch-nav:hover{background:var(--paper);color:var(--ink)}.menu-button{display:none;background:none;border:1px solid var(--line);padding:10px;font:11px var(--mono)}
+    .arrow,.watch-nav>span,.back-top>span,.pause-icon{font-family:"DejaVu Sans",Arial,sans-serif}
+    .pixel-wipe{position:absolute;inset:0;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(7,1fr);z-index:-4;pointer-events:none}.pixel-wipe span{background:#101511;opacity:.65;transition:opacity .8s ease}.hero.has-video .pixel-wipe span{opacity:0}
+    /* HERO — video first, with an original G.S.I. monitoring overlay. */
+    .hero{position:relative;min-height:820px;height:100svh;isolation:isolate;overflow:hidden;background:#141a18}.hero-video,.hero-fallback,.hero-shade,.scanlines,.hero-grid{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.hero-video{object-fit:cover;z-index:-5;opacity:0;transition:opacity 1.2s;filter:saturate(.75)}.hero.has-video .hero-video{opacity:1}.hero-fallback{z-index:-6;background:radial-gradient(ellipse at 70% 25%,#424c40,transparent 55%),linear-gradient(120deg,#151b18,#202a25 55%,#0c1210)}.hero-fallback::before{content:'G.S.I.';position:absolute;right:-.04em;top:15%;font-size:clamp(200px,35vw,620px);font-weight:900;letter-spacing:-.12em;color:rgba(238,237,230,.035);line-height:1}.hero-shade{z-index:-3;background:linear-gradient(90deg,rgba(5,9,7,.76),rgba(5,9,7,.1) 80%),linear-gradient(0deg,rgba(5,9,7,.94),transparent 70%,rgba(5,9,7,.22))}.scanlines{z-index:-2;opacity:.16;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.35) 4px);mix-blend-mode:multiply}.hero-grid{z-index:-1;background:linear-gradient(90deg,transparent calc(75% - 1px),rgba(238,237,230,.1) 75%,transparent calc(75% + 1px)),linear-gradient(0deg,transparent calc(50% - 1px),rgba(238,237,230,.08) 50%,transparent calc(50% + 1px))}.hud{position:absolute;top:124px;left:var(--gutter);color:#c7cfc6;font:9px/1.9 var(--mono);text-transform:uppercase;letter-spacing:.08em}.hud-transmission{width:196px;isolation:isolate}.tx-line{white-space:nowrap;min-height:1.9em}.tx-title{font-size:8px;letter-spacing:.045em;color:var(--paper)}.tx-channel{font-size:8px;letter-spacing:.13em;color:#c7cfc691}.tx-cipher{font-variant-numeric:tabular-nums;letter-spacing:.16em;color:#c7cfc6a8}.tx-cipher[data-cipher="1"]{color:#c7cfc66b}.tx-status{font-size:8px;letter-spacing:.1em;transition:color .35s}.tx-signature{font-size:7px;letter-spacing:.18em;color:#c7cfc66b}.hud-transmission::after{content:'';display:block;width:100%;height:1px;margin-top:7px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transform:scaleX(.05);transform-origin:left;transition:transform .8s ease,opacity .8s ease}.hud-transmission.is-received::after{opacity:.75;transform:scaleX(1)}.hud-transmission.is-received .tx-status{color:var(--green)}.hero-location{position:absolute;top:127px;right:var(--gutter);text-align:right;font:9px/1.9 var(--mono);letter-spacing:.1em;color:#c7cfc6}.live-dot{display:inline-block;background:var(--green);width:5px;height:5px;margin-right:9px;vertical-align:middle;border-radius:50%;box-shadow:0 0 10px #bdcfab55}.reticle{position:absolute;left:72%;top:43%;width:108px;height:108px;border:1px solid #eeede63d;border-radius:50%;pointer-events:none;transition:transform .8s cubic-bezier(.2,.7,.2,1);color:#eeede69c}.reticle::before,.reticle::after{content:'';position:absolute;background:currentColor;left:50%;top:50%;transform:translate(-50%,-50%)}.reticle::before{width:16px;height:1px}.reticle::after{height:16px;width:1px}.reticle-label{position:absolute;top:48px;left:119px;white-space:nowrap;font:8px var(--mono);letter-spacing:.09em}.hero-vertical{position:absolute;right:var(--gutter);top:42%;writing-mode:vertical-rl;font:9px var(--mono);letter-spacing:.18em;color:#eeede681}.hero-content{position:absolute;bottom:110px;left:var(--gutter);right:var(--gutter);max-width:950px}.hero-eyebrow{font:10px var(--mono);text-transform:uppercase;letter-spacing:.15em;margin-bottom:22px;color:#d1d4cb}.hero h1{line-height:.84;font-size:clamp(75px,10.4vw,164px);letter-spacing:-.065em;font-weight:900;text-transform:uppercase;max-width:950px}.hero h1 .line-one{display:block;font-size:.6em;letter-spacing:-.035em;line-height:1.05;white-space:nowrap}.hero h1 .line-two{display:block}.japanese{font-size:11px;letter-spacing:.32em;margin-top:22px;color:#d0d2ca}.hero-intro{margin-top:26px;display:flex;align-items:end;gap:45px}.hero-tagline{font-size:clamp(19px,2vw,27px);letter-spacing:-.035em;line-height:1.2;margin-bottom:10px}.hero-summary{font-size:13px;line-height:1.65;color:#c8ccc3;max-width:340px}.hero-enter{font:10px var(--mono);letter-spacing:.08em;white-space:nowrap;border:1px solid #eeede680;padding:17px 21px;display:flex;align-items:center;gap:39px;transition:background .2s,color .2s}.hero-enter:hover{background:var(--paper);color:var(--ink)}.hero-bottom{position:absolute;bottom:0;left:var(--gutter);right:var(--gutter);height:64px;border-top:1px solid #eeede640;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero-bottom-left{display:flex;gap:36px}.video-control{display:flex;align-items:center;gap:10px;background:transparent;border:0;font:9px var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:10px 0}.pause-icon{font-size:13px}.hero-bottom .scroll-cue{color:#eeede680}.video-unavailable{font:9px var(--mono);color:var(--muted)}
+    /* Shared editorial structure. */
+    .section{padding:105px var(--gutter)}.section-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:56px;gap:20px}.section-index{color:var(--muted)}.section-heading{font-size:clamp(45px,6vw,85px);font-weight:700;letter-spacing:-.065em;line-height:.98}.muted{color:var(--muted)}.world-opening{display:grid;grid-template-columns:1.1fr 1fr;gap:9%;align-items:start}.world-opening .section-heading{max-width:560px}.world-copy{padding-top:6px;font-size:16px;color:#c2c5bc;max-width:560px}.world-copy p+p{margin-top:22px}.world-copy strong{color:var(--paper);font-weight:400}.world-visuals{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:62px}.visual-slot{position:relative;aspect-ratio:16/9;background:#202520;overflow:hidden;border:1px solid #eeede624;display:flex;align-items:center;justify-content:center}.visual-slot::before{content:'';position:absolute;inset:18px;border:1px solid #eeede618;pointer-events:none}.visual-slot::after{content:'+';position:absolute;left:15px;top:8px;font:24px var(--mono);color:#eeede666}.placeholder-grid{position:absolute;inset:0;background-image:linear-gradient(#eeede607 1px,transparent 1px),linear-gradient(90deg,#eeede607 1px,transparent 1px);background-size:48px 48px}.placeholder-word{font-size:clamp(38px,5vw,76px);font-weight:700;letter-spacing:-.07em;color:#eeede623}.slot-label{position:absolute;left:25px;bottom:21px;display:flex;align-items:center;gap:10px;font:9px var(--mono);letter-spacing:.1em;color:#c7cdc2}.slot-label::before{content:'';width:5px;height:5px;border:1px solid #aab3a3}.slot-meta{position:absolute;right:25px;top:23px;font:9px var(--mono);color:#eeede655}.visual-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.visual-caption{display:flex;justify-content:space-between;gap:20px;padding-top:14px;font:10px/1.5 var(--mono);color:var(--muted)}.world-details{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;margin-top:58px}.world-detail{border-top:1px solid var(--line);padding-top:20px}.detail-num{font:10px var(--mono);color:var(--accent);margin-bottom:16px}.world-detail h3{font-size:21px;letter-spacing:-.035em;margin-bottom:12px;font-weight:500}.world-detail p{font-size:14px;line-height:1.75;color:var(--muted)}.between-line{padding:42px var(--gutter);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:25px}.between-line p{font-size:clamp(20px,3vw,37px);letter-spacing:-.045em;line-height:1.3}.between-line .small-plus{font:36px var(--mono);color:var(--accent)}
+    /* Cast: square, compact portraits. All text stays readable without a modal. */
+    .cast{background:var(--paper);color:var(--ink)}.cast .section-top{border-color:#10111135}.cast .section-index{color:#676c62}.cast-heading-row{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:45px}.cast-heading-row>p{max-width:280px;font-size:14px;line-height:1.7;color:#61665d}.cast-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:35px}.filter{background:transparent;border:1px solid #1011113b;padding:10px 15px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.06em;transition:all .2s}.filter:hover{border-color:var(--ink)}.filter[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}.cast-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:24px;row-gap:42px}.cast-card[hidden]{display:none}.cast-image{aspect-ratio:1;position:relative;background:#dadcd3;overflow:hidden;margin-bottom:18px;border:1px solid #1011111a;display:flex;align-items:center;justify-content:center}.cast-image::before{content:'';position:absolute;inset:13px;background:linear-gradient(#10111150,#10111150) left top/13px 1px no-repeat,linear-gradient(#10111150,#10111150) left top/1px 13px no-repeat,linear-gradient(#10111150,#10111150) right top/13px 1px no-repeat,linear-gradient(#10111150,#10111150) right top/1px 13px no-repeat,linear-gradient(#10111150,#10111150) left bottom/13px 1px no-repeat,linear-gradient(#10111150,#10111150) left bottom/1px 13px no-repeat,linear-gradient(#10111150,#10111150) right bottom/13px 1px no-repeat,linear-gradient(#10111150,#10111150) right bottom/1px 13px no-repeat;z-index:2;pointer-events:none}.cast-image .initials{font-size:clamp(40px,5.3vw,83px);font-weight:500;letter-spacing:-.09em;color:#a6aea0;transition:transform .5s}.cast-card:hover .initials{transform:scale(1.08)}.portrait-number{position:absolute;top:22px;left:23px;font:8px var(--mono);color:#687161;z-index:2}.portrait-label{position:absolute;bottom:22px;left:23px;font:8px var(--mono);letter-spacing:.1em;color:#687161;z-index:2}.portrait-cross{position:absolute;right:23px;bottom:20px;color:#687161;font:15px var(--mono);z-index:2}.cast-image img{position:absolute;width:100%;height:100%;object-fit:cover;z-index:1}.cast-image.has-image .initials,.cast-image.has-image .portrait-label,.cast-image.has-image .portrait-number,.cast-image.has-image .portrait-cross{display:none}.cast-card h3{font-size:24px;letter-spacing:-.045em;font-weight:500;margin-bottom:8px}.cast-role{font:9px/1.5 var(--mono);letter-spacing:.035em;min-height:28px;text-transform:uppercase;color:#7b3d28;margin-bottom:9px}.cast-bio{font-size:12px;line-height:1.75;color:#545b50}.cast-count{font:10px var(--mono);color:#63695f;margin-top:36px;padding-top:20px;border-top:1px solid #10111126}
+    /* Origin note. */
+    .origin{background:#1a211c}.origin-layout{display:grid;grid-template-columns:.8fr 1fr;gap:12%;align-items:start}.origin-title .section-heading{max-width:450px}.origin-title .origin-sub{color:var(--green);font:10px var(--mono);letter-spacing:.06em;margin-top:24px}.origin-text{max-width:610px}.origin-text p{font-size:clamp(17px,1.65vw,23px);line-height:1.65;letter-spacing:-.025em;color:#c9cfc4}.origin-text p+p{margin-top:25px}.origin-text p:last-of-type{color:var(--paper)}.signature{margin-top:36px;font:10px var(--mono);letter-spacing:.08em;display:flex;align-items:center;gap:15px}.signature::before{content:'';width:24px;height:1px;background:var(--accent)}
+    /* Watching. The YouTube player loads on click, with a direct-link fallback. */
+    .watch .section-heading{margin-bottom:44px}.intro-film{display:grid;grid-template-columns:1.65fr 1fr;gap:5%;align-items:center}.film-frame{aspect-ratio:16/9;background:#1b211c;position:relative;border:1px solid var(--line);isolation:isolate;overflow:hidden}.film-frame::before{content:'';position:absolute;inset:0;background:linear-gradient(125deg,#374435,#1b231c 45%,#0f1310);z-index:-2}.film-grid{position:absolute;inset:0;background-image:linear-gradient(#eeede608 1px,transparent 1px),linear-gradient(90deg,#eeede608 1px,transparent 1px);background-size:40px 40px;z-index:-1}.film-title-art{position:absolute;left:6%;bottom:11%;font-size:clamp(28px,4vw,62px);line-height:.93;letter-spacing:-.06em;font-weight:700;text-transform:uppercase}.film-title-art span{display:block}.film-title-art .outline{color:transparent;-webkit-text-stroke:1px #eeede6a0}.film-corner{position:absolute;top:20px;left:22px;font:8px var(--mono);letter-spacing:.08em;color:#c2cbbb}.film-duration{position:absolute;bottom:21px;right:22px;font:9px var(--mono);letter-spacing:.08em;color:#c2cbbb}.play-film{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;display:flex;align-items:center;justify-content:center}.play-circle{width:68px;height:68px;border:1px solid #eeede680;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#10111166;backdrop-filter:blur(6px);transition:background .25s,transform .25s}.play-film:hover .play-circle{background:var(--accent);border-color:var(--accent);transform:scale(1.08)}.play-triangle{width:0;height:0;border-top:9px solid transparent;border-bottom:9px solid transparent;border-left:14px solid var(--paper);margin-left:4px}.film-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}.film-frame.has-image .film-title-art,.film-frame.has-image .film-grid{display:none}.film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.film-copy .kicker{color:var(--green);font-size:9px;margin-bottom:21px}.film-copy h3{font-size:clamp(29px,3vw,43px);line-height:1.08;font-weight:500;letter-spacing:-.05em;max-width:370px;margin-bottom:20px}.film-copy p{font-size:14px;color:var(--muted);max-width:360px}.text-link{display:inline-flex;gap:35px;align-items:center;font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid #eeede650;padding-bottom:12px;margin-top:24px}.platforms{margin-top:55px;border-top:1px solid var(--line)}.platform{display:grid;grid-template-columns:70px 1fr 1fr 42px;gap:25px;align-items:center;border-bottom:1px solid var(--line);padding:28px 5px;transition:background .25s,padding .25s}.platform:hover{background:#eeede607;padding-left:16px;padding-right:16px}.platform-no{font:10px var(--mono);color:var(--muted)}.platform-name{font-size:clamp(24px,3vw,39px);letter-spacing:-.055em;line-height:1.1}.platform-handle{font:10px var(--mono);color:var(--muted);display:block;letter-spacing:0;margin-top:8px}.platform p{font-size:12px;max-width:310px;color:var(--muted);line-height:1.7}.platform .arrow{font-size:28px;justify-self:end}.platform:first-child .platform-name{color:var(--accent)}.viewing-notes{display:grid;grid-template-columns:1fr 1fr;gap:10%;margin-top:45px}.viewing-notes h3{font:10px var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:13px}.viewing-notes p{font-size:13px;color:var(--muted);max-width:480px}.site-footer{border-top:1px solid var(--line);padding:36px var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:25px}.footer-credit{font:10px/1.8 var(--mono);text-transform:uppercase;letter-spacing:.03em}.footer-credit span{color:var(--muted);display:block;font-size:9px;text-transform:none;letter-spacing:0}.back-top{font:10px var(--mono);text-transform:uppercase;display:flex;gap:30px;align-items:center}.scroll-progress{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:left;background:var(--accent);z-index:50;pointer-events:none}.reveal{opacity:1;transform:none}.motion .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.motion .reveal.is-visible{opacity:1;transform:none}
+    @media(min-width:1700px){.hero-content{max-width:1100px}.hero h1{font-size:180px}.hero{min-height:880px}.cast-grid{column-gap:36px}.cast-bio{font-size:14px}}
+    @media(max-width:1000px){.hero{min-height:760px}.header-right{gap:25px}.site-nav{gap:20px}.world-opening{gap:6%}.cast-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 24px}.cast-image .initials{font-size:75px}.cast-bio{font-size:13px}.origin-layout{gap:8%}.intro-film{grid-template-columns:1.4fr 1fr}.platform{grid-template-columns:35px 1fr 1fr 25px;gap:20px}.world-details{gap:25px}}
+    @media(max-width:700px){html{scroll-padding-top:30px}.site-header{height:76px}.brand{font-size:10px;width:80px}.brand span:last-child{font-size:19px}.header-right{gap:12px}.watch-nav{padding:11px 12px;gap:15px;font-size:9px}.menu-button{display:block}.site-nav{display:none;position:absolute;top:75px;left:0;right:0;background:#101111f5;padding:25px var(--gutter);border-bottom:1px solid var(--line);gap:25px;flex-wrap:wrap}.site-nav.is-open{display:flex}.hero{min-height:720px;height:100svh;max-height:1000px}.hud{top:105px;font-size:7px}.hud-transmission{width:150px}.tx-title{font-size:6.5px;letter-spacing:.025em}.tx-channel,.tx-status{font-size:6.5px}.tx-signature{font-size:6px}.hero-location{top:109px;font-size:8px;max-width:120px}.hero-vertical{display:none}.hero-content{bottom:104px}.hero-eyebrow{font-size:8px;letter-spacing:.1em;margin-bottom:18px}.hero h1{font-size:clamp(67px,17.2vw,115px)}.japanese{font-size:9px;letter-spacing:.18em;margin-top:18px}.hero-intro{display:block;margin-top:25px}.hero-tagline{font-size:23px;margin-bottom:8px}.hero-summary{font-size:12px;max-width:285px}.hero-enter{margin-top:23px;width:max-content;padding:14px 17px;font-size:9px;gap:33px}.hero-bottom{height:60px}.hero-bottom-left{gap:0}.hero-bottom-left .mono{font-size:8px;letter-spacing:.03em}.hero-bottom-left .mono:nth-child(2),.scroll-cue{display:none}.video-control{font-size:8px}.reticle{width:72px;height:72px;top:36%;left:69%}.reticle-label{left:80px;top:31px;font-size:7px}.section{padding:68px var(--gutter)}.section-top{margin-bottom:36px;padding-bottom:18px}.kicker{font-size:9px}.section-index{font-size:8px}.section-heading{font-size:49px}.world-opening{grid-template-columns:1fr;gap:30px}.world-copy{font-size:15px;max-width:none}.world-visuals{gap:27px;grid-template-columns:1fr;margin-top:36px}.world-visuals .visual-slot{aspect-ratio:16/9}.placeholder-word{font-size:61px}.world-details{grid-template-columns:1fr;gap:28px;margin-top:37px}.world-detail{display:grid;grid-template-columns:28px 1fr;column-gap:16px;padding-top:18px}.detail-num{grid-row:1/3;margin-top:3px}.world-detail h3{font-size:21px;margin-bottom:9px}.world-detail p{font-size:14px}.between-line{padding:28px var(--gutter)}.between-line p{font-size:24px;max-width:280px}.cast-heading-row{display:block;margin-bottom:28px}.cast-heading-row>p{margin-top:22px;max-width:300px;font-size:13px}.cast-filters{gap:6px;margin-bottom:25px}.filter{font-size:9px;padding:10px 12px}.cast-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:17px;row-gap:29px}.cast-card h3{font-size:23px}.cast-role{font-size:8px;min-height:25px;letter-spacing:0}.cast-bio{font-size:12px;line-height:1.7}.cast-image{margin-bottom:15px}.cast-image::before{inset:9px}.cast-image .initials{font-size:60px}.portrait-label{left:17px;bottom:16px;font-size:6px}.portrait-number{left:17px;top:17px;font-size:7px}.portrait-cross{right:15px;bottom:13px}.origin-layout{grid-template-columns:1fr;gap:36px}.origin-text p{font-size:19px}.origin-title .origin-sub{margin-top:20px}.intro-film{grid-template-columns:1fr;gap:30px}.film-title-art{font-size:clamp(30px,8vw,49px)}.play-circle{width:58px;height:58px}.film-copy h3{font-size:33px;max-width:320px}.film-copy p{max-width:none}.platforms{margin-top:35px}.platform{grid-template-columns:20px 1fr 24px;gap:16px;padding:23px 0}.platform-name{font-size:29px}.platform p{grid-column:2;grid-row:2;max-width:290px;margin-top:-5px}.platform .arrow{grid-column:3;grid-row:1/3;align-self:start}.platform-handle{font-size:9px}.platform-no{align-self:start;margin-top:7px;font-size:9px}.viewing-notes{grid-template-columns:1fr;gap:27px;margin-top:35px}.site-footer{padding-top:27px;padding-bottom:27px;align-items:start}.footer-credit{font-size:8px}.footer-credit span{font-size:8px;max-width:210px;margin-top:7px}.back-top{font-size:8px;gap:9px;white-space:nowrap;margin-top:3px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.motion .reveal{opacity:1;transform:none}.reticle{display:none}}
+
+    /* Official wordmark: the SVG viewport hides only transparent canvas margins.
+       The supplied PNG itself is untouched. The classroom image keeps its native ratio. */
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .brand{width:112px;flex-shrink:0}.asa-logo{display:block;width:100%;height:auto;overflow:hidden}
+    .hero h1{font-size:0;line-height:1;width:clamp(350px,43vw,590px);max-width:100%;letter-spacing:0}
+    .hero-intro{margin-top:29px}.hero-eyebrow{margin-bottom:26px}
+    .world-feature{display:grid;grid-template-columns:minmax(0,410px) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+    .school-portrait{aspect-ratio:3/4}.school-portrait img{object-fit:contain}
+    .school-portrait .placeholder-word{font-size:clamp(28px,3vw,55px)}
+    .visual-slot.has-image::before,.visual-slot.has-image::after,.visual-slot.has-image .placeholder-grid,.visual-slot.has-image .placeholder-word,.visual-slot.has-image .slot-label,.visual-slot.has-image .slot-meta{display:none}
+    .world-feature-copy .section-heading{font-size:clamp(44px,4.4vw,69px);line-height:1.02;margin-bottom:28px}
+    .world-feature-copy .world-copy{padding-top:0;max-width:none;font-size:15px}
+    
+    
+    
+    @media(max-width:1000px){.world-feature{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:38px}.world-feature-copy .section-heading{font-size:45px}.world-feature-copy .world-copy{font-size:14px}}
+    @media(max-width:700px){.brand{width:84px}.hero h1{width:min(100%,350px)}.hero-eyebrow{margin-bottom:23px}.hero-intro{margin-top:25px}.world-feature{grid-template-columns:1fr;gap:32px}.world-school{width:100%;max-width:280px;margin-inline:auto}.world-feature-copy .section-heading{font-size:46px}.world-feature-copy .world-copy{font-size:15px}.world-details{margin-top:38px}}
+    @media(max-width:360px){.site-header{gap:12px}.header-right{gap:8px}.brand{width:74px}.watch-nav{font-size:8px;padding:10px;gap:10px}.world-feature-copy .section-heading{font-size:40px}}
+
+    .brand-originals{width:118px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-transform:none}
+    .brand-originals .brand-name{font:800 16px/1 var(--sans);letter-spacing:.04em}
+    .brand-originals .brand-series{font:11px/1 var(--sans);letter-spacing:.13em}
+    .world-feature-copy .world-copy{max-width:760px}
+    @media(max-width:700px){.brand-originals{width:84px;gap:4px}.brand-originals .brand-name{font-size:13px}.brand-originals .brand-series{font-size:9px;letter-spacing:.11em}}
+    @media(max-width:360px){.brand-originals{width:74px}.brand-originals .brand-name{font-size:12px}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#world">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand brand-originals" href="#top" aria-label="MXVDXN Originals — back to top"><span class="brand-name">MXVDXN</span><span class="brand-series">Originals</span></a>
+    <div class="header-right">
+      <nav class="site-nav" id="navigation" aria-label="Main navigation"><a href="#world">The world</a><a href="#cast">The cast</a><a href="#origin">The origin</a></nav>
+      <a class="watch-nav" href="#watch">WHERE TO WATCH <span aria-hidden="true">↗</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="top" aria-labelledby="series-title">
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+      <div class="pixel-wipe" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div><div class="scanlines" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
+      <div class="hud hud-transmission" id="encrypted-transmission" aria-hidden="true">
+        <div class="tx-line tx-title">G.S.I. // ENCRYPTED TRANSMISSION</div>
+        <div class="tx-line tx-channel">JKT.BKK / CHANNEL_07</div>
+        <div class="tx-line tx-cipher" data-cipher="0">7F2A 09C1 8BE4 A603</div>
+        <div class="tx-line tx-cipher" data-cipher="1">D821 6AF0 C319 72BE</div>
+        <div class="tx-line tx-status" id="transmission-status">DECRYPTING PACKET_014</div>
+        <div class="tx-line tx-signature">SIGNATURE VERIFIED</div>
+      </div>
+      <div class="hero-location" aria-hidden="true"><span class="live-dot"></span>JAKARTA, INDONESIA<br>GARUDA–SIAM INITIATIVE<br>INDONESIA ↔ THAILAND</div>
+      <div class="reticle" aria-hidden="true"><span class="reticle-label">G.S.I. / VISUAL</span></div>
+      <div class="hero-vertical" aria-hidden="true">CLASSES / FRIENDSHIPS / COVERT ASSIGNMENTS</div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">AN INDEPENDENT SHORT-FILM SERIES BY MXVDXN</p>
+        <h1 id="series-title"><span class="sr-only">AFTER SCHOOL AGENTS</span><svg class="asa-logo" viewBox="88 244 850 462" aria-hidden="true" focusable="false"><image data-logo href="https://raw.githubusercontent.com/mxvdxn/sariploy/main/images/ASA_LOGO_TRANSPARANT.png" x="0" y="0" width="1024" height="1024" /></svg></h1>
+        <div class="hero-intro"><div><p class="hero-tagline">School is their cover.</p><p class="hero-summary">Sari and Ploy have classes to attend.<br>And a secret agency beneath their school.</p></div><a class="hero-enter link" href="#world">ENTER THEIR WORLD <span class="arrow" aria-hidden="true">↘</span></a></div>
+      </div>
+      <div class="hero-bottom"><div class="hero-bottom-left"><span class="mono">ACTION / COMEDY / FOUND FAMILY</span><span class="mono scroll-cue">SCROLL TO EXPLORE ↓</span></div><button class="video-control" type="button" id="video-toggle" aria-label="Pause background video"><span class="pause-icon" aria-hidden="true">Ⅱ</span><span class="video-control-label">PAUSE LOOP</span></button><span class="video-unavailable" id="video-unavailable" hidden>VIDEO UNAVAILABLE</span></div>
+    </section>
+    <section class="section world" id="world" aria-labelledby="world-title">
+      <div class="section-top"><p class="kicker">Above & below ground</p><span class="section-index mono">01 / THE WORLD</span></div>
+      <div class="world-feature">
+        <figure class="world-school reveal"><div class="visual-slot school-portrait" data-image="school" data-alt="The After School Agents cast in their Jakarta classroom"><div class="placeholder-grid" aria-hidden="true"></div><span class="placeholder-word" aria-hidden="true">AFTER SCHOOL.</span><span class="slot-meta" aria-hidden="true">01 / ABOVE GROUND</span><span class="slot-label">SCHOOL STILL / PLACEHOLDER</span></div><figcaption class="visual-caption"><span>One school. Two lives.</span><span>JAKARTA / ID</span></figcaption></figure>
+        <div class="world-feature-copy reveal">
+          <h2 class="section-heading" id="world-title">There’s still school<br>in the morning.</h2>
+          <div class="world-copy"><p><strong>Sari, an Indonesian student, and Ploy, a Thai exchange student, are best friends and secret agents.</strong> At their Jakarta high school, a summons to the principal’s office can mean a covert assignment.</p><p>The school hides the headquarters of the Garuda-Siam Initiative: an Indonesian–Thai agency fighting criminal networks operating between the two countries.</p><p>AFTER SCHOOL AGENTS follows them through the work and the hours around it. There are dangerous handovers and extraordinary fights, afternoons spent trying to make time for friends, siblings who worry too much, and friends who know exactly how to get on one another’s nerves.</p><p>Sari is usually the one reading the room; Ploy is more likely to say what she feels. Their friendship makes room for teasing, irritation, and the trust that comes from looking after each other. Around Laras, the independent operative they treat as an older sister, both are much more willing to be fussed over.</p><p>Some of the things they want are simple: a meal together, time with someone they’ve missed, or a quiet afternoon. Getting there can be the difficult part. After all of it, there’s still school in the morning.</p></div>
+        </div>
+      </div>
+      <div class="world-details"><article class="world-detail reveal"><p class="detail-num">[ 01 ]</p><h3>Recruited for a reason.</h3><p>The student agents are martial-arts prodigies, trained since childhood. Sari’s Jaipong-inflected Silat is precise and resourceful. Ploy’s Muay Thai is direct and explosive.</p></article><article class="world-detail reveal"><p class="detail-num">[ 02 ]</p><h3>A promise to keep.</h3><p>For Sari and Ploy, the work comes with lifelong financial security and care for their mothers. In return, they stay ready for assignments while keeping up their lives as students.</p></article><article class="world-detail reveal"><p class="detail-num">[ 03 ]</p><h3>Across two countries.</h3><p>Agents recruited in Bangkok work alongside their Indonesian colleagues in Jakarta. The school’s exchange program provides their cover—and lets them keep their Thai school uniforms.</p></article></div>
+    </section>
+    <div class="between-line"><p>A meal together.<br>A quiet afternoon.<br>Preferably without a mission.</p><span class="small-plus" aria-hidden="true">+</span></div>
+    <section class="section cast" id="cast" aria-labelledby="cast-title">
+      <div class="section-top"><p class="kicker">Friends, rivals & found family</p><span class="section-index mono">02 / THE CAST</span></div>
+      <div class="cast-heading-row reveal"><h2 class="section-heading" id="cast-title">Good company.<br>Complicated afternoons.</h2><p>Sari and Ploy are at the center.<br>There are plenty of people around them worth getting to know.</p></div>
+      <div class="cast-filters" aria-label="Filter the cast"><button class="filter" type="button" data-filter="all" aria-pressed="true">Everyone</button><button class="filter" type="button" data-filter="field" aria-pressed="false">Field agents</button><button class="filter" type="button" data-filter="hq" aria-pressed="false">Headquarters</button><button class="filter" type="button" data-filter="family" aria-pressed="false">Friends & family</button></div>
+      <div class="cast-grid" id="cast-grid">
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="sari" data-alt="Sari"><span class="portrait-number" aria-hidden="true">01 / ASA</span><span class="initials" aria-hidden="true">S</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Sari</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">Sari is calm, observant, and dryly funny. The Indonesian agent fights with Jaipong-inflected Silat and lets her guard down around Ploy and Laras.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="ploy" data-alt="Ploy"><span class="portrait-number" aria-hidden="true">02 / ASA</span><span class="initials" aria-hidden="true">P</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Ploy</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">A Thai Muay Thai fighter and Sari’s closest friend. Ploy speaks Indonesian fluently, is openly affectionate with the people she loves, and rarely needs persuading to stop for food.</p>
+        </article>
+        <article class="cast-card" data-group="family">
+          <div class="cast-image" data-image="laras" data-alt="Laras"><span class="portrait-number" aria-hidden="true">03 / ASA</span><span class="initials" aria-hidden="true">L</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Laras</h3><p class="cast-role">INDEPENDENT OPERATIVE</p><p class="cast-bio">Laras works through her own contacts and underground network. She is Wulan’s older sister, and the older-sister figure Sari and Ploy turn to for care, guidance, and protection.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="sekar" data-alt="Sekar"><span class="portrait-number" aria-hidden="true">04 / ASA</span><span class="initials" aria-hidden="true">S</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Sekar</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">The eyepatch and katana are hard to miss. Sekar is competitive and protective, especially when Sari is involved. Their rivalry leaves plenty of room for admiration and loyalty.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="busaba" data-alt="Busaba"><span class="portrait-number" aria-hidden="true">05 / ASA</span><span class="initials" aria-hidden="true">B</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Busaba</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">A Thai agent recognizable by her dark mask and oversized scythe. Her rivalry with Ploy runs on competition and loyalty; she takes it personally when someone else threatens the duo.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="arumi" data-alt="Arumi"><span class="portrait-number" aria-hidden="true">06 / ASA</span><span class="initials" aria-hidden="true">A</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Arumi</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">Arumi’s admiration for Sari can make her shy and formal around her. In the field, she is responsible, observant, and fully capable of holding her own.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="wulan" data-alt="Wulan"><span class="portrait-number" aria-hidden="true">07 / ASA</span><span class="initials" aria-hidden="true">W</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Wulan</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">Disciplined and blunt, Wulan tends to say what everyone else is circling around. Laras’s younger sister meets most situations with a straight face and a dry observation.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="fai" data-alt="Fai"><span class="portrait-number" aria-hidden="true">08 / ASA</span><span class="initials" aria-hidden="true">F</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Fai</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">Fai is the practical optimist in the group. She responds to trouble by looking for something they can do about it, and encourages the others to keep going.</p>
+        </article>
+        <article class="cast-card" data-group="field">
+          <div class="cast-image" data-image="jane" data-alt="Jane"><span class="portrait-number" aria-hidden="true">09 / ASA</span><span class="initials" aria-hidden="true">J</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Jane</h3><p class="cast-role">FIELD AGENT</p><p class="cast-bio">Jane is an earnest Thai agent who usually voices the group’s most immediate concern. Her reactions are hard to hide, and her signature weapons are golden needles.</p>
+        </article>
+        <article class="cast-card" data-group="hq">
+          <div class="cast-image" data-image="rendi" data-alt="Rendi"><span class="portrait-number" aria-hidden="true">10 / ASA</span><span class="initials" aria-hidden="true">R</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Rendi</h3><p class="cast-role">TECHNICAL OPERATIONS OFFICER</p><p class="cast-bio">Rendi brings field experience to the workshop, working with Jati on G.S.I.’s equipment and technical support. Sari and Ploy know him as an easygoing older-brother figure with dry humor.</p>
+        </article>
+        <article class="cast-card" data-group="hq">
+          <div class="cast-image" data-image="jati" data-alt="Jati"><span class="portrait-number" aria-hidden="true">11 / ASA</span><span class="initials" aria-hidden="true">J</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Jati</h3><p class="cast-role">TECHNICAL OPERATIONS OFFICER</p><p class="cast-bio">Jati is Rendi’s partner in technical operations and Rani’s protective older brother. He’s close to Sari and Ploy, and his concern for Rani regularly earns him some teasing.</p>
+        </article>
+        <article class="cast-card" data-group="hq">
+          <div class="cast-image" data-image="rani" data-alt="Rani"><span class="portrait-number" aria-hidden="true">12 / ASA</span><span class="initials" aria-hidden="true">R</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Rani</h3><p class="cast-role">OPERATIONS CONTROLLER</p><p class="cast-bio">Rani coordinates missions from headquarters, keeping the field teams connected and supported. Resourceful and fond of field work herself, she sometimes wishes Jati and the others would worry a little less.</p>
+        </article>
+        <article class="cast-card" data-group="hq">
+          <div class="cast-image" data-image="ratih" data-alt="Bu Ratih"><span class="portrait-number" aria-hidden="true">13 / ASA</span><span class="initials" aria-hidden="true">BR</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Bu Ratih</h3><p class="cast-role">HEAD OF OPERATIONS</p><p class="cast-bio">Bu Ratih runs G.S.I.’s field operations, from briefings to post-mission follow-up. She assigns and directs the teams, with Rani coordinating their support from headquarters.</p>
+        </article>
+        <article class="cast-card" data-group="hq">
+          <div class="cast-image" data-image="boss" data-alt="Pak Boss"><span class="portrait-number" aria-hidden="true">14 / ASA</span><span class="initials" aria-hidden="true">PB</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Pak Boss</h3><p class="cast-role">DIRECTOR</p><p class="cast-bio">G.S.I.’s director. Pak Boss sets the agency’s direction and keeps his instructions brief. Behind the stern manner is a protective concern for the agents and the futures they have entrusted to him.</p>
+        </article>
+        <article class="cast-card" data-group="family">
+          <div class="cast-image" data-image="mamet" data-alt="Mamet"><span class="portrait-number" aria-hidden="true">15 / ASA</span><span class="initials" aria-hidden="true">M</span><span class="portrait-label">PHOTO / PLACEHOLDER</span><span class="portrait-cross" aria-hidden="true">+</span></div>
+          <h3>Mamet</h3><p class="cast-role">TEAM MASCOT</p><p class="cast-bio">The team’s black cat. Ploy openly adores and pampers him; Sari’s affection tends to hide behind irritation. Mamet makes his opinions clear with a look, a paw, or a meow.</p>
+        </article>
+      </div>
+      <p class="cast-count" id="cast-count" role="status" aria-live="polite">15 CHARACTERS / ONE SHARED WORLD.</p>
+    </section>
+    <section class="section origin" id="origin" aria-labelledby="origin-title">
+      <div class="section-top"><p class="kicker">A note from Dan</p><span class="section-index mono">03 / THE ORIGIN</span></div>
+      <div class="origin-layout reveal"><div class="origin-title"><h2 class="section-heading" id="origin-title">It started with<br>Sari & Ploy.</h2><p class="origin-sub">TWO CHARACTERS. A WORLD THAT KEPT GROWING.</p></div><div class="origin-text"><p>It all started with Sari and Ploy, two student agents I created to test the AI video model Seedance 2.0. I began releasing their films as SARI & PLOY. As I kept making more, their world grew and new characters became part of it.</p><p>I loved seeing them interact. I wanted to spend more time with the people around Sari and Ploy, put different characters together, and give them stories of their own.</p><p>That’s how AFTER SCHOOL AGENTS became the umbrella for this growing cast. Sari and Ploy are still at the center. There are just more people I want to follow now.</p><div class="signature"><a href="https://www.instagram.com/mxvdxn/" target="_blank" rel="noopener noreferrer" class="link">DAN PRADANA / MXVDXN <span class="arrow" aria-hidden="true">↗</span></a></div></div></div>
+    </section>
+    <section class="section watch" id="watch" aria-labelledby="watch-title">
+      <div class="section-top"><p class="kicker">Your first assignment</p><span class="section-index mono">04 / WHERE TO WATCH</span></div>
+      <h2 class="section-heading reveal" id="watch-title">Meet them here.</h2>
+      <div class="intro-film reveal"><div class="film-frame" id="film-frame" data-image="introduction"><div class="film-grid" aria-hidden="true"></div><span class="film-corner" aria-hidden="true">AFTER SCHOOL AGENTS / THE INTRODUCTION</span><div class="film-title-art" aria-hidden="true"><span>WE ARE (NOT)</span><span class="outline">JUST STUDENTS.</span></div><span class="film-duration" aria-hidden="true">05:29</span><button class="play-film" id="play-film" type="button" aria-label="Play We Are (Not) Just Students on YouTube"><span class="play-circle"><span class="play-triangle" aria-hidden="true"></span></span></button></div><div class="film-copy"><p class="kicker">THE INTRODUCTION / 5:29</p><h3>We Are (Not)<br>Just Students</h3><p>Meet Sari, Ploy, and their fellow agents. The introductory film brings together the school, the hidden G.S.I. headquarters, and the double life they share.</p><a class="text-link link" href="https://www.youtube.com/watch?v=1aKfr6N4Pgc" target="_blank" rel="noopener noreferrer">OPEN ON YOUTUBE <span class="arrow" aria-hidden="true">↗</span></a></div></div>
+      <div class="platforms"><a class="platform link" href="https://www.instagram.com/asa.mxvdxn/" target="_blank" rel="noopener noreferrer"><span class="platform-no">01</span><span class="platform-name">Instagram<span class="platform-handle">@asa.mxvdxn</span></span><p>The easiest place to start. Films, extra character posts, and Instagram-only fan service.</p><span class="arrow" aria-hidden="true">↗</span></a><a class="platform link" href="https://www.youtube.com/@mxvdxn-studio" target="_blank" rel="noopener noreferrer"><span class="platform-no">02</span><span class="platform-name">YouTube<span class="platform-handle">MXVDXN Studio</span></span><p>Find the AFTER SCHOOL AGENTS playlist on MXVDXN Studio and watch the films in one place.</p><span class="arrow" aria-hidden="true">↗</span></a><a class="platform link" href="https://www.tiktok.com/@asa.mxvdxn" target="_blank" rel="noopener noreferrer"><span class="platform-no">03</span><span class="platform-name">TikTok<span class="platform-handle">@asa.mxvdxn</span></span><p>Watch the films on the dedicated ASA account, on the platform you already enjoy.</p><span class="arrow" aria-hidden="true">↗</span></a></div>
+      <div class="viewing-notes"><article><h3>Standalone stories</h3><p>Most films tell a complete story in about five to six minutes. Begin with an individual film and get to know the relationships as you watch more.</p></article><article><h3>New here? You’re in the right place.</h3><p>Start with AFTER SCHOOL AGENTS; no earlier viewing is required. The SARI & PLOY seasons are there whenever you want more of the characters’ history.</p></article></div>
+    </section>
+  </main>
+  <footer class="site-footer"><p class="footer-credit">AFTER SCHOOL AGENTS / CREATED BY <a class="link" href="https://www.instagram.com/mxvdxn/" target="_blank" rel="noopener noreferrer">MXVDXN ↗</a><span>An independent short-film series by Dan Pradana, created using generative AI.</span></p><a class="back-top" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a></footer>
+  <noscript><style>.cast-filters,.video-control,.play-film{display:none}</style></noscript>
+  <script>
+    /* ================================================================
+       YOUR ASSETS — this is the only place to change image/video paths.
+       Keep "" for the designed placeholder. Examples:
+         sari: "assets/sari.jpg",
+         school: "assets/school.jpg",
+       Cast portraits are square. The classroom image keeps its native ratio.
+       Other stills use the layout framing. Local relative paths
+       and https URLs both work. No build step or dependencies required.
+       ================================================================ */
+    const ASSETS = {
+      logo: "https://raw.githubusercontent.com/mxvdxn/sariploy/main/images/ASA_LOGO_TRANSPARANT.png",
+      heroVideo: "https://github.com/mxvdxn/mxvdxn.github.io/raw/refs/heads/main/video_files/AFTER_SCHOOL_AGENTS_LOOP.mp4",
+      heroVideoFallback: "https://raw.githubusercontent.com/mxvdxn/mxvdxn.github.io/main/video_files/AFTER_SCHOOL_AGENTS_LOOP.mp4",
+      heroPoster: "",
+      images: {
+        school: "https://raw.githubusercontent.com/mxvdxn/sariploy/main/images/ASA_Classroom_Cast.jpg", introduction: "",
+        sari: "", ploy: "", laras: "", sekar: "", busaba: "",
+        arumi: "", wulan: "", fai: "", jane: "", rendi: "",
+        jati: "", rani: "", ratih: "", boss: "", mamet: ""
+      }
+    };
+
+    document.querySelectorAll('[data-logo]').forEach(image => image.setAttribute('href', ASSETS.logo));
+
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const video = document.getElementById('hero-video');
+    const hero = document.querySelector('.hero');
+    const videoToggle = document.getElementById('video-toggle');
+    const unavailable = document.getElementById('video-unavailable');
+    const pixelWipe = document.querySelector('.pixel-wipe');
+    if (!motionPreference.matches) {
+      const fragment = document.createDocumentFragment();
+      for (let i = 0; i < 84; i++) { const pixel = document.createElement('span'); pixel.style.transitionDelay = ((i * 37 % 19) * .04) + 's'; fragment.appendChild(pixel); }
+      pixelWipe.appendChild(fragment);
+    }
+    let triedFallback = false;
+    let autoplayBlocked = false;
+    let userPaused = motionPreference.matches;
+    video.muted = true;
+    if (ASSETS.heroPoster) video.poster = ASSETS.heroPoster;
+    function updateVideoControl() {
+      const paused = video.paused || autoplayBlocked;
+      videoToggle.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video');
+      videoToggle.querySelector('.video-control-label').textContent = paused ? 'PLAY LOOP' : 'PAUSE LOOP';
+      videoToggle.querySelector('.pause-icon').textContent = paused ? '▷' : 'Ⅱ';
+    }
+    async function playVideo() {
+      try { await video.play(); autoplayBlocked = false; }
+      catch (_) { autoplayBlocked = true; }
+      updateVideoControl();
+    }
+    video.addEventListener('loadeddata', () => { hero.classList.add('has-video'); if (!userPaused && !document.hidden) playVideo(); });
+    video.addEventListener('error', () => {
+      if (!triedFallback && ASSETS.heroVideoFallback && ASSETS.heroVideoFallback !== ASSETS.heroVideo) {
+        triedFallback = true; video.src = ASSETS.heroVideoFallback; video.load();
+      } else { videoToggle.hidden = true; videoToggle.style.display = 'none'; unavailable.hidden = false; }
+    });
+    video.addEventListener('play', updateVideoControl);
+    video.addEventListener('pause', updateVideoControl);
+    videoToggle.addEventListener('click', () => { if (video.paused) { userPaused = false; playVideo(); } else { userPaused = true; video.pause(); } });
+    if (motionPreference.matches) video.removeAttribute('autoplay');
+    video.src = ASSETS.heroVideo;
+    updateVideoControl();
+    let heroVisible = true;
+    if ('IntersectionObserver' in window) {
+      const mediaObserver = new IntersectionObserver(entries => { heroVisible = entries[0].isIntersecting; if (!heroVisible) video.pause(); else if (!userPaused && !document.hidden) playVideo(); }, { threshold: 0 });
+      mediaObserver.observe(hero);
+    }
+    document.addEventListener('visibilitychange', () => { if (document.hidden) video.pause(); else if (!userPaused && heroVisible) playVideo(); });
+    motionPreference.addEventListener('change', event => { if (event.matches) { userPaused = true; video.pause(); } });
+
+    // Apply images without removing the placeholder if an image cannot load.
+    document.querySelectorAll('[data-image]').forEach(slot => {
+      const key = slot.dataset.image;
+      const url = ASSETS.images[key];
+      if (!url) return;
+      const img = new Image();
+      img.alt = slot.dataset.alt || (key === 'school' ? 'School life in After School Agents' : key === 'headquarters' ? 'G.S.I. headquarters beneath the school' : 'We Are (Not) Just Students');
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.addEventListener('load', () => { if (key === 'school') slot.style.aspectRatio = img.naturalWidth + ' / ' + img.naturalHeight; slot.classList.add('has-image'); slot.querySelectorAll('.slot-label').forEach(label => label.hidden = true); });
+      img.addEventListener('error', () => img.remove());
+      if (key === 'introduction') img.className = 'film-poster';
+      slot.appendChild(img); img.src = url;
+    });
+
+    const nav = document.getElementById('navigation');
+    const menuButton = document.querySelector('.menu-button');
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') !== 'true';
+      menuButton.setAttribute('aria-expanded', String(open)); menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation'); nav.classList.toggle('is-open', open); menuButton.textContent = open ? '×' : '☰';
+    });
+    function closeMenu() { menuButton.setAttribute('aria-expanded', 'false'); menuButton.setAttribute('aria-label', 'Open navigation'); nav.classList.remove('is-open'); menuButton.textContent = '☰'; }
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+
+    const cards = [...document.querySelectorAll('.cast-card')];
+    const count = document.getElementById('cast-count');
+    count.textContent = '15 CHARACTERS / ONE SHARED WORLD.';
+    document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('[data-filter]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      const filter = button.dataset.filter;
+      cards.forEach(card => { card.hidden = filter !== 'all' && card.dataset.group !== filter; });
+      const visible = cards.filter(card => !card.hidden).length;
+      count.textContent = filter === 'all' ? '15 CHARACTERS / ONE SHARED WORLD.' : visible + ' CHARACTERS / ' + button.textContent.toUpperCase();
+    }));
+
+    document.getElementById('play-film').addEventListener('click', () => {
+      const frame = document.getElementById('film-frame');
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/1aKfr6N4Pgc?autoplay=1&rel=0';
+      iframe.title = 'AFTER SCHOOL AGENTS — We Are (Not) Just Students';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      frame.replaceChildren(iframe);
+    });
+
+    if ('IntersectionObserver' in window && !motionPreference.matches) {
+      document.documentElement.classList.add('motion');
+      const reveal = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); reveal.unobserve(entry.target); } }), { threshold: .08 });
+      document.querySelectorAll('.reveal').forEach(el => reveal.observe(el));
+    }
+    const progress = document.querySelector('.scroll-progress');
+    let scrollQueued = false;
+    function showProgress() { const height = document.documentElement.scrollHeight - innerHeight; progress.style.transform = 'scaleX(' + (height > 0 ? Math.min(1, Math.max(0, scrollY / height)) : 0) + ')'; scrollQueued = false; }
+    addEventListener('scroll', () => { if (!scrollQueued) { requestAnimationFrame(showProgress); scrollQueued = true; } }, { passive: true });
+    addEventListener('resize', showProgress); showProgress();
+    const reticle = document.querySelector('.reticle');
+    if (matchMedia('(pointer: fine)').matches && !motionPreference.matches) {
+      hero.addEventListener('pointermove', event => { const box = hero.getBoundingClientRect(); reticle.style.transform = 'translate(' + ((event.clientX - box.left) / box.width - .5) * 48 + 'px,' + ((event.clientY - box.top) / box.height - .5) * 34 + 'px)'; });
+      hero.addEventListener('pointerleave', () => { reticle.style.transform = ''; });
+    }
+
+    // Decorative encrypted transmission. Scoped to this six-line corner module.
+    (() => {
+      const panel = document.getElementById('encrypted-transmission');
+      const rows = [...panel.querySelectorAll('[data-cipher]')];
+      const status = document.getElementById('transmission-status');
+      const hex = '0123456789ABCDEF';
+      let packet = 14;
+      let elapsed = 0;
+      let lastTick = null;
+      let rowTicks = [0, 0];
+      let phase = '';
+      let visible = true;
+      let animation = null;
+      function renderPhase() {
+        const nextPhase = elapsed >= 2500 ? 'received' : 'decrypting';
+        if (nextPhase === phase) return;
+        phase = nextPhase;
+        status.textContent = phase === 'received' ? 'PACKET RECEIVED' : 'DECRYPTING PACKET_' + String(packet).padStart(3, '0');
+        panel.classList.toggle('is-received', phase === 'received');
+      }
+      function scramble(row) {
+        const chars = [...row.textContent];
+        for (let n = 0; n < 3; n++) {
+          let at;
+          do { at = Math.floor(Math.random() * chars.length); } while (chars[at] === ' ');
+          chars[at] = hex[Math.floor(Math.random() * hex.length)];
+        }
+        row.textContent = chars.join('');
+      }
+      function tick(now) {
+        const delta = lastTick === null ? 0 : Math.min(now - lastTick, 100);
+        lastTick = now;
+        elapsed += delta;
+        if (elapsed >= 4100) { elapsed -= 4100; packet++; }
+        rows.forEach((row, index) => {
+          rowTicks[index] += delta;
+          const interval = index === 0 ? 150 : 230;
+          if (rowTicks[index] >= interval) { rowTicks[index] %= interval; scramble(row); }
+        });
+        renderPhase();
+        animation = requestAnimationFrame(tick);
+      }
+      function sync() {
+        const run = visible && !document.hidden && !motionPreference.matches && !userPaused;
+        if (run && animation === null) { lastTick = null; animation = requestAnimationFrame(tick); }
+        else if (!run && animation !== null) { cancelAnimationFrame(animation); animation = null; lastTick = null; }
+      }
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => { visible = entries[0].isIntersecting; sync(); });
+        observer.observe(panel);
+      }
+      document.addEventListener('visibilitychange', sync);
+      motionPreference.addEventListener('change', sync);
+      video.addEventListener('play', sync);
+      video.addEventListener('pause', sync);
+      videoToggle.addEventListener('click', sync);
+      renderPhase();
+      sync();
+    })();
+  </script>
+</body>
+</html>
