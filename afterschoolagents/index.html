@@ -388,11 +388,10 @@
     /* Consistent editorial container rhythm on ultrawide displays */
     .world>.section-top,.world-feature,.world-details,
     .cast>.section-top,.cast-heading-row,.cast-filters,.cast-grid,.cast-count,
-    .watch>.section-top,.watch>.section-heading,.watch>.intro-film,
-    .site-footer{max-width:1440px;margin-inline:auto}
+    .watch>.section-top,.watch>.section-heading,.watch>.intro-film{max-width:1440px;margin-inline:auto}
     .between-line{max-width:100%}
-    .world,.cast,.watch,.site-footer{padding-inline:var(--gutter)}
-    .site-footer{max-width:calc(1440px + 2 * var(--gutter));padding-bottom:max(clamp(30px,4vw,56px),env(safe-area-inset-bottom))}
+    .world,.cast,.watch{padding-inline:var(--gutter)}
+    .site-footer{max-width:none;margin-inline:0;padding-inline:max(var(--gutter),calc((100% - 1440px) / 2));padding-bottom:max(clamp(30px,4vw,56px),env(safe-area-inset-bottom))}
     @media(min-width:1001px){
       .world-school{position:sticky;top:36px}
     }
