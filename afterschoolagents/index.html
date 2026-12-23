@@ -221,6 +221,17 @@ dialog::backdrop{background:#050505d9}html:has(dialog[open]){overflow:hidden}
  .archive-scope{grid-area:3/1}
  .archive-toggle{grid-area:1/2/4/3}
 }
+
+/* Standalone films within the ASA universe */
+.world-stories{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);gap:2.4vw;padding:var(--g);background:var(--ink);color:var(--paper);border-bottom:1px solid var(--line);align-items:start}
+.world-stories-heading{min-width:0}
+.world-stories-heading h2{font:400 clamp(1.9rem,3.25vw,4.25rem)/1.03 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.world-stories-heading p{max-width:35ch;margin-top:clamp(12px,1.2vw,24px);font-size:clamp(1rem,1.13vw,1.4rem);line-height:1.45;color:#d5d5ce}
+.world-stories-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.5vw,28px)}
+.world-stories-grid .episode-cover{aspect-ratio:16/9}
+.world-stories-grid .episode-cover img{object-fit:cover}
+@media(max-width:850px){.world-stories{grid-template-columns:1fr;gap:20px}.world-stories-heading h2{font-size:clamp(2rem,5.7vw,3.6rem)}.world-stories-heading p{max-width:60ch}}
+@media(max-width:680px){.world-stories{padding-block:26px}.world-stories-grid{grid-template-columns:1fr;gap:20px}.world-stories-heading h2{font-size:clamp(2rem,8vw,3.25rem)}}
 </style>
 </head>
 <body>
@@ -847,6 +858,34 @@ dialog::backdrop{background:#050505d9}html:has(dialog[open]){overflow:hidden}
         </details>
         </div>
       </div>
+    </section>
+    <section class="world-stories" id="world-stories" aria-labelledby="world-stories-title">
+      <div class="world-stories-heading">
+        <h2 id="world-stories-title">FROM THE WORLD OF<br>“AFTER SCHOOL AGENTS”</h2>
+        <p>Standalone stories set in the After School Agents universe, following other agents and characters beyond the main series.</p>
+      </div>
+      <ul class="episode-grid world-stories-grid" aria-label="Standalone films">
+        <li class="episode-card">
+          <a class="episode-cover" data-episode="PtHchvsbVtg" href="https://www.youtube.com/watch?v=PtHchvsbVtg" aria-label="Play DEAD MEAT AT 3 AM">
+            <img src="https://i.ytimg.com/vi/PtHchvsbVtg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-circle" aria-hidden="true"><span class="play-triangle"></span></span>
+          </a>
+          <div class="episode-info">
+            <h4>DEAD MEAT AT 3 AM</h4>
+            <details><summary class="mono">Synopsis</summary><p>Three in the morning at a cramped Jakarta noodle stall. Two women in a bad mood, a woodcutting axe, two rusted machetes, and six local thugs who walk through the plastic curtains thinking they picked an easy table.</p></details>
+          </div>
+        </li>
+        <li class="episode-card">
+          <a class="episode-cover" data-episode="WOGCJ0qR7n4" href="https://www.youtube.com/watch?v=WOGCJ0qR7n4" aria-label="Play OIL &amp; BONE">
+            <img src="https://i.ytimg.com/vi/WOGCJ0qR7n4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <span class="play-circle" aria-hidden="true"><span class="play-triangle"></span></span>
+          </a>
+          <div class="episode-info">
+            <h4>OIL &amp; BONE</h4>
+            <details><summary class="mono">Synopsis</summary><p>Two in the morning inside a cramped Jakarta massage room. A regular crime boss who gets a little too comfortable, three bodyguards waiting right behind the red curtain, and a brand-new Thai therapist with very steady hands. He really should have asked who booked the appointment.</p></details>
+          </div>
+        </li>
+      </ul>
     </section>
     <section class="instagram-feature" aria-labelledby="instagram-title">
       <div class="instagram-copy">
@@ -1847,10 +1886,10 @@ all('.legacy-banner').forEach(banner=>{
         el.classList.add('reveal-stagger');
         el.style.setProperty('--stagger', (i * 80) + 'ms');
       });
-      document.querySelectorAll('.between-line, .agent-files-heading, .archive-header, .instagram-copy, .development-layout').forEach(el => {
+      document.querySelectorAll('.between-line, .agent-files-heading, .archive-header, .world-stories-heading, .instagram-copy, .development-layout').forEach(el => {
         el.classList.add('reveal');
       });
-      document.querySelectorAll('#watch .episode-library .episode-card, .agent-file, .archive-file').forEach((el, i) => {
+      document.querySelectorAll('#watch .episode-library .episode-card, .world-stories-grid .episode-card, .agent-file, .archive-file').forEach((el, i) => {
         el.classList.add('reveal', 'reveal-stagger');
         el.style.setProperty('--stagger', ((i % 4) * 55) + 'ms');
       });
